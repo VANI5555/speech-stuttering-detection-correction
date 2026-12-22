@@ -1,0 +1,24 @@
+# Audio processing
+librosa
+soundfile
+
+# Data processing
+numpy
+pandas
+Pillow
+
+# Visualization
+matplotlib
+
+# Machine learning
+scikit-learn
+
+# Deep learning
+torch
+torchvision
+
+# Speech recognition
+openai-whisper
+
+# Text-to-speech
+gTTS
